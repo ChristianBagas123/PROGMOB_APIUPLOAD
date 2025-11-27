@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\obj\\Debug\\net9.0-ios\\iossimulator-x64\\scopedcss\\bundle\\OnlineTraining.styles.css",
+      "PackagePath": "staticwebassets\\OnlineTraining.styles.css"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.build.OnlineTraining.props",
+      "PackagePath": "build\\OnlineTraining.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildMultiTargeting.OnlineTraining.props",
+      "PackagePath": "buildMultiTargeting\\OnlineTraining.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildTransitive.OnlineTraining.props",
+      "PackagePath": "buildTransitive\\OnlineTraining.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

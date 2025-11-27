@@ -1,0 +1,130 @@
+﻿@page "/trainers/form"
+@page "/trainers/form/{Id:int}"
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+@if (Id.HasValue)
+{
+    <PageTitle>Edit Pengajar</PageTitle>
+    <h1>Edit Pengajar</h1>
+}
+else
+{
+    <PageTitle>Tambah Pengajar</PageTitle>
+    <h1>Tambah Pengajar</h1>
+}
+
+@if (trainer == null)
+{
+    <p><em>Memuat formulir...</em></p>
+}
+else
+{
+    <EditForm Model="trainer" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+
+        <div class="mb-3">
+            <label for="name" class="form-label">Nama</label>
+            <InputText id="name" class="form-control" @bind-Value="trainer.Name" />
+            <ValidationMessage For="@(() => trainer.Name)" />
+        </div>
+
+        <div class="mb-3">
+            <label for="expertise" class="form-label">Keahlian</label>
+            <InputText id="expertise" class="form-control" @bind-Value="trainer.Expertise" />
+            <ValidationMessage For="@(() => trainer.Expertise)" />
+        </div>
+
+        <div class="mb-3">
+            <label for="bio" class="form-label">Bio</label>
+            <InputTextArea id="bio" class="form-control" @bind-Value="trainer.Bio" rows="3" />
+            <ValidationMessage For="@(() => trainer.Bio)" />
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(errorMessage))
+        {
+            <div class="alert alert-danger">@errorMessage</div>
+        }
+
+        <button type="submit" class="btn btn-success" disabled="@isSaving">
+            @if (isSaving)
+            {
+                <span class="spinner-border spinner-border-sm"></span>
+                <span>Menyimpan...</span>
+            }
+            else
+            {
+                <span class="oi oi-check"></span>
+                <span>Simpan</span>
+            }
+        </button>
+        <button type="button" class="btn btn-secondary" @onclick="GoBack">
+            <span class="oi oi-x"></span> Batal
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter]
+    public int? Id { get; set; }
+
+    private Trainer? trainer;
+    private string errorMessage = string.Empty;
+    private bool isSaving = false;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        if (Id.HasValue)
+        {
+            // Mode Edit: Ambil data dari API
+            trainer = await Http.GetFromJsonAsync<Trainer>($"api/trainers/{Id.Value}");
+        }
+        else
+        {
+            // Mode Tambah: Buat objek baru
+            trainer = new Trainer();
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        isSaving = true;
+        errorMessage = string.Empty;
+        try
+        {
+            HttpResponseMessage response;
+            if (Id.HasValue)
+            {
+                // Update (PUT)
+                response = await Http.PutAsJsonAsync($"api/trainers/{Id.Value}", trainer);
+            }
+            else
+            {
+                // Create (POST)
+                response = await Http.PostAsJsonAsync("api/trainers", trainer);
+            }
+
+            if (response.IsSuccessStatusCode)
+            {
+                GoBack();
+            }
+            else
+            {
+                errorMessage = $"Error: {await response.Content.ReadAsStringAsync()}";
+            }
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Exception: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    private void GoBack()
+    {
+        Nav.NavigateTo("/trainers");
+    }
+}

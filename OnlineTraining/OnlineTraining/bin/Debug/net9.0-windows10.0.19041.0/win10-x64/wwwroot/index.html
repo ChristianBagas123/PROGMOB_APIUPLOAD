@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>OnlineTraining</title>
+    <base href="/" />
+    <link rel="stylesheet" href="_content/OnlineTraining.Shared/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="_content/OnlineTraining.Shared/app.css" />
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="OnlineTraining.styles.css" />
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <div class="status-bar-safe-area"></div>
+
+    <div id="app">Loading...</div>
+
+    <script src="_framework/blazor.webview.js" autostart="false"></script>
+
+    <script src="js/fileHelpers.js"></script>
+
+    <script src="script.js"></script>
+
+    <script>
+        window.triggerFileInput = function (element) {
+            element.click();
+        }
+    </script>
+
+    <script>
+        window.triggerCamera = function (element) {
+            element.setAttribute("capture", "environment");
+            element.click();
+        }
+    </script>
+
+    <script src="js/camera.js"></script>
+
+    <script>
+        window.openNativeCamera = (inputId) => {
+            const input = document.getElementById(inputId);
+            console.log("JS: openNativeCamera dipanggil. Element:", input);
+
+            if (!input) {
+                alert("Error: input kamera tidak ditemukan!");
+                return;
+            }
+
+            input.setAttribute("capture", "environment");
+            input.click();
+        };
+
+        window.triggerInput = (element) => {
+            element.click();
+        };
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OnlineTraining\\OnlineTraining.Web\\OnlineTraining.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OnlineTraining.Api\\OnlineTraining.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

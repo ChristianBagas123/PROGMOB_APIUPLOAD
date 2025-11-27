@@ -1,0 +1,121 @@
+﻿@page "/trainers"
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Daftar Pengajar</PageTitle>
+
+<h1>Daftar Pengajar</h1>
+
+<div class="row mb-3">
+    <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Cari berdasarkan nama, keahlian, atau bio..."
+               @bind="searchQuery"
+               @bind:event="oninput"
+               @onkeyup="SearchData" />
+    </div>
+    <div class="col-md-6 text-end">
+        <button class="btn btn-primary" @onclick="GoToTrainerForm">
+            <span class="oi oi-plus"></span> Tambah Pengajar
+        </button>
+    </div>
+</div>
+
+@if (trainers == null)
+{
+    <p><em>Memuat data pengajar...</em></p>
+}
+else if (trainers.Count == 0)
+{
+    <p><em>Tidak ada data pengajar.</em></p>
+}
+else
+{
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Keahlian</th>
+                <th style="width: 150px;">Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in trainers)
+            {
+                <tr>
+                    <td>@trainer.Name</td>
+                    <td>@trainer.Expertise</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary" @onclick="() => EditTrainer(trainer.Id)">
+                            <span class="oi oi-pencil"></span>
+                        </button>
+                        <button class="btn btn-sm btn-outline-danger" @onclick="() => DeleteTrainer(trainer.Id, trainer.Name)">
+                            <span class="oi oi-trash"></span>
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Trainer>? trainers;
+    private string searchQuery = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        try
+        {
+            trainers = await Http.GetFromJsonAsync<List<Trainer>>("api/trainers");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading trainers: {ex.Message}");
+        }
+    }
+
+    private async Task SearchData()
+    {
+        try
+        {
+            trainers = await Http.GetFromJsonAsync<List<Trainer>>($"api/trainers/search?q={searchQuery}");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error searching trainers: {ex.Message}");
+        }
+    }
+
+    private void GoToTrainerForm()
+    {
+        Nav.NavigateTo("/trainers/form");
+    }
+
+    private void EditTrainer(int id)
+    {
+        Nav.NavigateTo($"/trainers/form/{id}");
+    }
+
+    private async Task DeleteTrainer(int id, string name)
+    {
+        // Dalam aplikasi hybrid, konfirmasi JS sederhana mungkin tidak selalu berfungsi.
+        // Untuk demo, kita langsung hapus.
+        try
+        {
+            var response = await Http.DeleteAsync($"api/trainers/{id}");
+            if (response.IsSuccessStatusCode)
+            {
+                await LoadData(); // Muat ulang data
+            }
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error deleting trainer: {ex.Message}");
+        }
+    }
+}

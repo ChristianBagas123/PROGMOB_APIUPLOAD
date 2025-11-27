@@ -1,0 +1,680 @@
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.runtimeconfig.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Authorization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.Forms.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.WebView.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.WebView.Maui.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Metadata.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Binder.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.DependencyInjection.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Composite.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.Debug.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Options.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.JSInterop.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Controls.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Controls.Xaml.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Essentials.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Graphics.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ar\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ca\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\cs\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\da\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\de\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\el\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\es\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\fi\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\fr\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\he\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hi\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hr\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hu\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\id\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\it\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ja\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ko\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ms\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\nb\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\nl\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pl\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pt-BR\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pt\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ro\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ru\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\sk\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\sv\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\th\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\tr\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\uk\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\vi\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-HK\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hans\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hant\Microsoft.Maui.Controls.resources.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.CSharp.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.Core.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Win32.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Win32.Registry.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.AppContext.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Buffers.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Concurrent.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Immutable.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.NonGeneric.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Specialized.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.Annotations.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.DataAnnotations.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.EventBasedAsync.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.TypeConverter.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Configuration.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Console.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Core.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.Common.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.DataSetExtensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Contracts.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Debug.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.DiagnosticSource.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.FileVersionInfo.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Process.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.StackTrace.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.TextWriterTraceListener.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Tools.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.TraceSource.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Tracing.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Drawing.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Drawing.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Dynamic.Runtime.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Formats.Asn1.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Formats.Tar.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.Calendars.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.Extensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.Brotli.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.FileSystem.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.ZipFile.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.AccessControl.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.DriveInfo.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.Watcher.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.IsolatedStorage.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.MemoryMappedFiles.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipelines.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipes.AccessControl.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipes.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.UnmanagedMemoryStream.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Expressions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Parallel.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Queryable.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Memory.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Http.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Http.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.HttpListener.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Mail.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.NameResolution.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.NetworkInformation.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Ping.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Quic.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Requests.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Security.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.ServicePoint.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Sockets.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebClient.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebHeaderCollection.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebProxy.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebSockets.Client.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebSockets.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Numerics.Vectors.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Numerics.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ObjectModel.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.DataContractSerialization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Uri.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Xml.Linq.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Xml.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.DispatchProxy.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.ILGeneration.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.Lightweight.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Extensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Metadata.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.TypeExtensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.Reader.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.ResourceManager.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.Writer.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.CompilerServices.Unsafe.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.CompilerServices.VisualC.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Extensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Handles.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.JavaScript.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Intrinsics.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Loader.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Numerics.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Formatters.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Xml.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.AccessControl.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Claims.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Algorithms.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Cng.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Csp.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Encoding.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.OpenSsl.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.X509Certificates.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Principal.Windows.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Principal.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.SecureString.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ServiceModel.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ServiceProcess.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.CodePages.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.Extensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encodings.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.RegularExpressions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Channels.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Overlapped.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Dataflow.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Extensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Parallel.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Thread.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.ThreadPool.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Timer.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Transactions.Local.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Transactions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ValueTuple.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Web.HttpUtility.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Windows.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.Linq.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.ReaderWriter.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.Serialization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XDocument.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XPath.XDocument.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XPath.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XmlDocument.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XmlSerializer.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\WindowsBase.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\mscorlib.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\netstandard.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.MacCatalyst.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.CoreLib.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Globalization.Native.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Globalization.Native.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.IO.Compression.Native.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.IO.Compression.Native.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Native.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Native.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Net.Security.Native.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Net.Security.Native.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Security.Cryptography.Native.Apple.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Security.Cryptography.Native.Apple.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-debugger-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-debugger-stub-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-diagnostics_tracing-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-diagnostics_tracing-stub-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-hot_reload-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-hot_reload-stub-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-marshal-ilgen-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-marshal-ilgen-stub-static.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmonosgen-2.0.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmonosgen-2.0.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.MacCatalyst.registrar.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-debug.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-debug.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-nativeaot-debug.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-nativeaot.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.a
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.dylib
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.csproj.AssemblyReference.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rpswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjimswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjsmrazor.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjsmcshtml.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\scopedcss\bundle\OnlineTraining.styles.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\z9qn6msjkg-obgb1x923p.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\s2olig5y98-73sn6ptjlw.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\s6jcc6na35-vusxs67skj.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.json.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.build.OnlineTraining.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.buildMultiTargeting.OnlineTraining.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.buildTransitive.OnlineTraining.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.pack.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.upToDateCheck.txt
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\z9qn6msjkg-obgb1x923p.br
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\s2olig5y98-73sn6ptjlw.br
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\s6jcc6na35-vusxs67skj.br
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.publish.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.publish.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.inputs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauifont.inputs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauisplash.inputs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauisplash.stamp
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appiconItunesArtwork.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon83.5x83.5@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon76x76@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon60x60@3x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon60x60@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon40x40@3x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon40x40@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon29x29@3x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon29x29@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon20x20@3x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon20x20@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\Contents.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot@3x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot@2x.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot.png
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.stamp
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.outputs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\f\MauiInfo.plist
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauifont.stamp
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\f\OpenSans-Regular.ttf
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_PartialAppManifest.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_BundleResourceWithLogicalName.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_ProcessedImageAssetsPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ibtool\_ProcessedInterfaceDefinitionsPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\copySceneKitAssets\_ProcessedSceneKitAssetsPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\collada\_ProcessedColladaAssetsPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\atlas\_ProcessedTextureAtlasesPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\coremlc\_PartialAppManifest.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\coremlc\_BundleResourceWithLogicalName.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\_ProcessedBundleResourcesPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\_ProcessedContentPath.items
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.AssemblyInfoInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.AssemblyInfo.cs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.csproj.CoreCompileInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.MvcApplicationPartsAssemblyInfo.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\XamlC.stamp
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTr.1668F7FC.Up2Date
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\refint\OnlineTraining.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.genruntimeconfig.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ref\OnlineTraining.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.runtimeconfig.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Authorization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.Forms.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.WebView.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Components.WebView.Maui.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.AspNetCore.Metadata.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Binder.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Configuration.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.DependencyInjection.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Composite.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileProviders.Physical.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Logging.Debug.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Options.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Extensions.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.JSInterop.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Controls.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Controls.Xaml.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Essentials.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Graphics.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ar\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ca\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\cs\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\da\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\de\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\el\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\es\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\fi\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\fr\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\he\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hi\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hr\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\hu\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\id\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\it\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ja\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ko\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ms\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\nb\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\nl\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pl\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pt-BR\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\pt\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ro\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ru\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\sk\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\sv\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\th\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\tr\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\uk\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\vi\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-HK\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hans\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hant\Microsoft.Maui.Controls.resources.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.CSharp.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.Core.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Win32.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Win32.Registry.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.AppContext.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Buffers.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Concurrent.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Immutable.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.NonGeneric.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.Specialized.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Collections.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.Annotations.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.DataAnnotations.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.EventBasedAsync.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.TypeConverter.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ComponentModel.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Configuration.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Console.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Core.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.Common.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.DataSetExtensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Data.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Contracts.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Debug.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.DiagnosticSource.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.FileVersionInfo.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Process.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.StackTrace.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.TextWriterTraceListener.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Tools.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.TraceSource.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Diagnostics.Tracing.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Drawing.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Drawing.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Dynamic.Runtime.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Formats.Asn1.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Formats.Tar.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.Calendars.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.Extensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Globalization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.Brotli.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.FileSystem.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.ZipFile.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Compression.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.AccessControl.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.DriveInfo.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.Watcher.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.FileSystem.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.IsolatedStorage.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.MemoryMappedFiles.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipelines.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipes.AccessControl.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.Pipes.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.UnmanagedMemoryStream.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.IO.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Expressions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Parallel.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.Queryable.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Linq.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Memory.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Http.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Http.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.HttpListener.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Mail.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.NameResolution.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.NetworkInformation.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Ping.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Quic.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Requests.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Security.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.ServicePoint.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.Sockets.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebClient.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebHeaderCollection.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebProxy.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebSockets.Client.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.WebSockets.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Net.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Numerics.Vectors.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Numerics.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ObjectModel.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.DataContractSerialization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Uri.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Xml.Linq.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.Xml.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.DispatchProxy.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.ILGeneration.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.Lightweight.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Emit.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Extensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Metadata.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.TypeExtensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Reflection.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.Reader.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.ResourceManager.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Resources.Writer.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.CompilerServices.Unsafe.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.CompilerServices.VisualC.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Extensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Handles.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.JavaScript.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.InteropServices.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Intrinsics.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Loader.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Numerics.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Formatters.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.Xml.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.Serialization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Runtime.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.AccessControl.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Claims.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Algorithms.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Cng.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Csp.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Encoding.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.OpenSsl.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.X509Certificates.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Cryptography.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Principal.Windows.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.Principal.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.SecureString.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Security.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ServiceModel.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ServiceProcess.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.CodePages.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.Extensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encoding.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Encodings.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Text.RegularExpressions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Channels.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Overlapped.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Dataflow.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Extensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.Parallel.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Tasks.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Thread.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.ThreadPool.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.Timer.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Threading.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Transactions.Local.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Transactions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.ValueTuple.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Web.HttpUtility.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Windows.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.Linq.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.ReaderWriter.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.Serialization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XDocument.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XPath.XDocument.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XPath.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XmlDocument.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.XmlSerializer.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Xml.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\WindowsBase.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\mscorlib.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\netstandard.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.MacCatalyst.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\System.Private.CoreLib.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Globalization.Native.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Globalization.Native.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.IO.Compression.Native.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.IO.Compression.Native.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Native.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Native.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Net.Security.Native.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Net.Security.Native.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Security.Cryptography.Native.Apple.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libSystem.Security.Cryptography.Native.Apple.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-debugger-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-debugger-stub-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-diagnostics_tracing-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-diagnostics_tracing-stub-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-hot_reload-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-hot_reload-stub-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-marshal-ilgen-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmono-component-marshal-ilgen-stub-static.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmonosgen-2.0.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libmonosgen-2.0.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.MacCatalyst.registrar.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-debug.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-debug.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-nativeaot-debug.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-nativeaot.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.a
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.dylib
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.Shared.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.csproj.AssemblyReference.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rpswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjimswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjsmrazor.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\rjsmcshtml.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\scopedcss\bundle\OnlineTraining.styles.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\z9qn6msjkg-obgb1x923p.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\s2olig5y98-robjkahn6j.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\s6jcc6na35-vusxs67skj.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.json.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.build.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssets.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.OnlineTraining.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.build.OnlineTraining.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.buildMultiTargeting.OnlineTraining.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets\msbuild.buildTransitive.OnlineTraining.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.pack.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.upToDateCheck.txt
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\z9qn6msjkg-obgb1x923p.br
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\s2olig5y98-robjkahn6j.br
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\compressed\publish\s6jcc6na35-vusxs67skj.br
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.publish.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\staticwebassets.publish.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.inputs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauifont.inputs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauisplash.inputs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauisplash.stamp
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appiconItunesArtwork.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon83.5x83.5@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon76x76@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon60x60@3x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon60x60@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon40x40@3x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon40x40@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon29x29@3x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon29x29@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon20x20@3x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\appicon20x20@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\Assets.xcassets\appicon.appiconset\Contents.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot@3x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot@2x.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\resizetizer\r\dotnet_bot.png
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.stamp
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.outputs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauifont.stamp
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_PartialAppManifest.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_BundleResourceWithLogicalName.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\actool\_ProcessedImageAssetsPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ibtool\_ProcessedInterfaceDefinitionsPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\copySceneKitAssets\_ProcessedSceneKitAssetsPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\collada\_ProcessedColladaAssetsPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\atlas\_ProcessedTextureAtlasesPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\coremlc\_PartialAppManifest.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\coremlc\_BundleResourceWithLogicalName.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\_ProcessedBundleResourcesPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\_ProcessedContentPath.items
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.GeneratedMSBuildEditorConfig.editorconfig
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.AssemblyInfoInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.AssemblyInfo.cs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.csproj.CoreCompileInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.MvcApplicationPartsAssemblyInfo.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\XamlC.stamp
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTr.1668F7FC.Up2Date
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\refint\OnlineTraining.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\OnlineTraining.genruntimeconfig.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ref\OnlineTraining.dll

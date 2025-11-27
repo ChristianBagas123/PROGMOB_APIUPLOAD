@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\OnlineTraining.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\OnlineTraining.Shared.naga9ysrac.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\camera.js",
+      "PackagePath": "staticwebassets\\js\\camera.js"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\fileHelpers.js",
+      "PackagePath": "staticwebassets\\js\\fileHelpers.js"
+    },
+    {
+      "Id": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\script.js",
+      "PackagePath": "staticwebassets\\script.js"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.OnlineTraining.Shared.props",
+      "PackagePath": "build\\OnlineTraining.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.OnlineTraining.Shared.props",
+      "PackagePath": "buildMultiTargeting\\OnlineTraining.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.OnlineTraining.Shared.props",
+      "PackagePath": "buildTransitive\\OnlineTraining.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

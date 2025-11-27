@@ -1,0 +1,149 @@
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.staticwebassets.runtime.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\appsettings.Development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\appsettings.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugProxy.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Newtonsoft.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.staticwebassets.runtime.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.exe
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.deps.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.runtimeconfig.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Authorization.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Metadata.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.JSInterop.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.JSInterop.WebAssembly.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.csproj.AssemblyReference.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.AssemblyInfoInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.AssemblyInfo.cs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.csproj.CoreCompileInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Web.styles.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\compressed\wjjjmj2i1a-vusxs67skj.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTr.7251A0E3.Up2Date
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\refint\OnlineTraining.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.genruntimeconfig.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\ref\OnlineTraining.Web.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.sourcelink.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\appsettings.Development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\appsettings.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugProxy.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\BlazorDebugProxy\Newtonsoft.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.staticwebassets.runtime.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.staticwebassets.runtime.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.exe
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.deps.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.runtimeconfig.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Authorization.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Metadata.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.JSInterop.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\Microsoft.JSInterop.WebAssembly.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Web.Client.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\bin\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.csproj.AssemblyReference.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.AssemblyInfoInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.AssemblyInfo.cs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.csproj.CoreCompileInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Web.styles.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\compressed\wjjjmj2i1a-vusxs67skj.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTr.7251A0E3.Up2Date
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\refint\OnlineTraining.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\OnlineTraining.Web.genruntimeconfig.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\ref\OnlineTraining.Web.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Web\obj\Debug\net9.0\staticwebassets.build.json.cache

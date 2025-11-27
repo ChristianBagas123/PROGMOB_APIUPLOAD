@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\wwwroot\app.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining\wwwroot\index.html

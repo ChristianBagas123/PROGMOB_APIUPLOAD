@@ -1,0 +1,2 @@
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json

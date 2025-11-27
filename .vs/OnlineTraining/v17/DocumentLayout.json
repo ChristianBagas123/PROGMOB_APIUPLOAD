@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\pages\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\pages\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{819045C3-BA6D-4D66-A103-025425B44ACE}|OnlineTraining\\OnlineTraining\\OnlineTraining.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{819045C3-BA6D-4D66-A103-025425B44ACE}|OnlineTraining\\OnlineTraining\\OnlineTraining.csproj|solutionrelative:onlinetraining\\onlinetraining\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CFEBD62-559A-415A-BE9D-145EC9F166FE}|OnlineTraining\\OnlineTraining.Web\\OnlineTraining.Web.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CFEBD62-559A-415A-BE9D-145EC9F166FE}|OnlineTraining\\OnlineTraining.Web\\OnlineTraining.Web.csproj|solutionrelative:onlinetraining\\onlinetraining.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\wwwroot\\js\\camera.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\wwwroot\\js\\camera.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{819045C3-BA6D-4D66-A103-025425B44ACE}|OnlineTraining\\OnlineTraining\\OnlineTraining.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{819045C3-BA6D-4D66-A103-025425B44ACE}|OnlineTraining\\OnlineTraining\\OnlineTraining.csproj|solutionrelative:onlinetraining\\onlinetraining\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\wwwroot\\js\\filehelpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\wwwroot\\js\\filehelpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\wwwroot\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\wwwroot\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining.api\\publicclasses\\uploadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|solutionrelative:onlinetraining.api\\publicclasses\\uploadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining.api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|solutionrelative:onlinetraining.api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|solutionrelative:onlinetraining.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\pages\\trainerform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\pages\\trainerform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\pages\\trainers.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\pages\\trainers.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining\\onlinetraining.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6ABB98-5FB5-41ED-B475-05682AF63B63}|OnlineTraining\\OnlineTraining.Shared\\OnlineTraining.Shared.csproj|solutionrelative:onlinetraining\\onlinetraining.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|solutionrelative:onlinetraining.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|d:\\onlinetraining\\progmob_uploadimg\\onlinetraining.api\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94701389-F432-4C9D-8E52-55604A0770B4}|OnlineTraining.Api\\OnlineTraining.Api.csproj|solutionrelative:onlinetraining.api\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "camera.js",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\camera.js",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\camera.js",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\camera.js",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\camera.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-27T08:24:02.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Web\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Web\\Program.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Web\\Program.cs",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:37:27.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining\\wwwroot\\index.html",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\wwwroot\\index.html",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining\\wwwroot\\index.html",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-27T04:04:52.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fileHelpers.js",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\fileHelpers.js",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\fileHelpers.js",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\fileHelpers.js",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\js\\fileHelpers.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-27T04:04:05.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseForm.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\CourseForm.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Pages\\CourseForm.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\CourseForm.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Pages\\CourseForm.razor",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwEYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T14:13:16.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Course.cs",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Course.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Course.cs",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:30:37.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UploadHandler.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\PublicClasses\\UploadHandler.cs",
+              "RelativeDocumentMoniker": "OnlineTraining.Api\\PublicClasses\\UploadHandler.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\PublicClasses\\UploadHandler.cs",
+              "RelativeToolTip": "OnlineTraining.Api\\PublicClasses\\UploadHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:08:59.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OnlineTraining.Api\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OnlineTraining.Api\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:06:06.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Home.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T01:13:19.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Courses.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Courses.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Courses.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Courses.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Courses.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T14:12:58.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TrainerForm.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\TrainerForm.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Pages\\TrainerForm.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\TrainerForm.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Pages\\TrainerForm.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T14:12:35.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Trainers.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Trainers.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Trainers.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Pages\\Trainers.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Pages\\Trainers.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T14:12:05.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining\\MauiProgram.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining\\MauiProgram.cs",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining\\MauiProgram.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:06:32.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "script.js",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\script.js",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\script.js",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\wwwroot\\script.js",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\wwwroot\\script.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-27T04:08:23.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "OnlineTraining\\OnlineTraining.Shared\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining\\OnlineTraining.Shared\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "OnlineTraining\\OnlineTraining.Shared\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T14:10:15.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "OnlineTraining.Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "OnlineTraining.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T14:05:42.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Trainer.cs",
+              "RelativeDocumentMoniker": "OnlineTraining.Api\\Trainer.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Trainer.cs",
+              "RelativeToolTip": "OnlineTraining.Api\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:04:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineTraining.Api\\Program.cs",
+              "ToolTip": "D:\\OnlineTraining\\PROGMOB_UPLOADIMG\\OnlineTraining.Api\\Program.cs",
+              "RelativeToolTip": "OnlineTraining.Api\\Program.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAwwPUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:48:08.794Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

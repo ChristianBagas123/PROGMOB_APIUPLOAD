@@ -1,0 +1,251 @@
+﻿@page "/courses"
+@inject HttpClient Http
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+
+<PageTitle>Daftar Kelas</PageTitle>
+
+<h1>Daftar Kelas</h1>
+
+<div class="row mb-3">
+    @* <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Cari berdasarkan judul, kategori, atau pengajar..."
+               @bind="searchQuery"
+               @bind:event="oninput"
+               @onkeyup="SearchData" />
+    </div> *@
+    <div class="col-md-6 text-end">
+        <button class="btn btn-primary" @onclick="GoToCourseForm">
+            <span class="oi oi-plus"></span> Tambah Kelas
+        </button>
+    </div>
+</div>
+
+@* @if (courses == null)
+{
+    <p><em>Memuat data kelas...</em></p>
+}
+else if (courses.Count == 0)
+{
+    <p><em>Tidak ada data kelas.</em></p>
+}
+else
+{
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Judul</th>
+                <th>Pengajar</th>
+                <th>Kategori</th>
+                <th style="width: 150px;">Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var course in courses)
+            {
+                <tr>
+                    <td>@course.Title</td>
+                    <td>@course.TrainerName</td>
+                    <td>@course.Category</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary" @onclick="() => EditCourse(course.Id)">
+                            <span class="oi oi-pencil"></span>
+                        </button>
+                        <button class="btn btn-sm btn-outline-danger" @onclick="() => DeleteCourse(course.Id, course.Title)">
+                            <span class="oi oi-trash"></span>
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+} *@
+
+@if (courses == null)
+{
+    <p><em>Memuat data kursus...</em></p>
+}
+else if (!courses.Any())
+{
+    <p>Tidak ada kursus yang tersedia.</p>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var courseGroup in groupedCourses)
+        {
+            <div class="col-md-4">
+                <div class="p-3 bg-light rounded-3 shadow-sm">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="fw-semibold">@courseGroup.Key</h5>
+                        <a href="#" class="text-primary text-decoration-none fw-semibold">→</a>
+                    </div>
+
+                    <div class="d-flex flex-column gap-3">
+                        @foreach (var c in courseGroup.Value)
+                        {
+                            <div class="card border-0 shadow-sm p-2 d-flex flex-row align-items-center justify-content-between">
+
+                                <div class="d-flex flex-row align-items-center">
+                                    <img src="@GetImage(c)" class="rounded" width="80" height="80" alt="course" />
+
+                                    <div class="ms-3">
+                                        <p class="m-0 fw-semibold text-danger">@c.TrainerName</p>
+                                        <p class="m-0">@c.Title</p>
+                                        <small class="text-muted">@c.Category · ⭐ 4.8</small>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex flex-column gap-1">
+
+                                    <button class="btn btn-sm btn-outline-primary"
+                                            @onclick="() => EditCourse(c.Id)">
+                                        Edit
+                                    </button>
+
+                                    <button class="btn btn-sm btn-outline-danger"
+                                            @onclick="() => DeleteCourse(c.Id, c.Title)">
+                                        Delete
+                                    </button>
+
+                                </div>
+
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    // private List<Course>? courses;
+    // private string searchQuery = string.Empty;
+
+    // protected override async Task OnInitializedAsync()
+    // {
+    //     await LoadData();
+    // }
+
+    // private async Task LoadData()
+    // {
+    //     try
+    //     {
+    //         courses = await Http.GetFromJsonAsync<List<Course>>("api/courses");
+    //     }
+    //     catch (Exception ex)
+    //     {
+    //         Console.WriteLine($"Error loading courses: {ex.Message}");
+    //     }
+    // }
+
+    // private async Task SearchData()
+    // {
+    //     try
+    //     {
+    //         courses = await Http.GetFromJsonAsync<List<Course>>($"api/courses/search?q={searchQuery}");
+    //     }
+    //     catch (Exception ex)
+    //     {
+    //         Console.WriteLine($"Error searching courses: {ex.Message}");
+    //     }
+    // }
+
+     private void GoToCourseForm()
+     {
+         Nav.NavigateTo("/courses/form");
+     }
+
+    private void EditCourse(int id)
+    {
+        Nav.NavigateTo($"/courses/form/{id}");
+    }
+
+    // private async Task DeleteCourse(int id, string title)
+    // {
+    //     try
+    //     {
+    //         var response = await Http.DeleteAsync($"api/courses/{id}");
+    //         if (response.IsSuccessStatusCode)
+    //         {
+    //             await LoadData(); 
+    //         }
+    //     }
+    //     catch (Exception ex)
+    //     {
+    //         Console.WriteLine($"Error deleting course: {ex.Message}");
+    //     }
+    // }
+
+    private async Task DeleteCourse(int id, string title)
+    {
+        bool confirmDelete = await JS.InvokeAsync<bool>("confirm", $"Hapus kursus '{title}'?");
+        if (!confirmDelete) return;
+
+        var response = await Http.DeleteAsync($"api/courses/{id}");
+
+        if (response.IsSuccessStatusCode)
+        {
+            await LoadData();
+
+            groupedCourses = courses
+                .GroupBy(c => c.Category)
+                .ToDictionary(g => g.Key, g => g.ToList());
+
+            StateHasChanged();
+        }
+    }
+
+
+    private List<Course>? courses;
+    private Dictionary<string, List<Course>> groupedCourses = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+       
+            // Ganti base address sesuai API kamu
+            await LoadData();
+
+            // Kelompokkan kursus berdasarkan kategori
+            groupedCourses = courses
+                .GroupBy(c => c.Category)
+                .ToDictionary(g => g.Key, g => g.ToList());
+        
+        
+    }
+
+    private async Task LoadData()
+    {
+        try
+        {
+            courses = await Http.GetFromJsonAsync<List<Course>>("api/courses");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading courses: {ex.Message}");
+        }
+    }
+
+    private string GetCategoryImage(string category)
+    {
+        return category switch
+        {
+            "Programming" => "https:source.unsplash.com/80x80/?programming",
+            "Data Science" => "https:source.unsplash.com/80x80/?ai,technology",
+            _ => "https://source.unsplash.com/80x80/?learning"
+        };
+    }
+
+    private string GetImage(Course c)
+    {
+        if (!string.IsNullOrWhiteSpace(c.ImagePath))
+        {
+            return $"https://localhost:7176{c.ImagePath}";
+        }
+
+        return GetCategoryImage(c.Category); // fallback default image
+    }
+
+}

@@ -1,0 +1,117 @@
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.deps.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.AssemblyReference.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfoInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfo.cs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.CoreCompileInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Shared.styles.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\projectbundle\OnlineTraining.Shared.bundle.scp.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\wycpxvp8wk-da95v2qkru.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\nhd7anh13e-6gzpyzhau4.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\pth2j47m99-8inm30yfxf.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\tqf51oeigk-naga9ysrac.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\8hvz0hotgt-naga9ysrac.gz
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.OnlineTraining.Shared.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.OnlineTraining.Shared.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.OnlineTraining.Shared.props
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\refint\OnlineTraining.Shared.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\ref\OnlineTraining.Shared.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.deps.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.AssemblyReference.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfoInputs.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfo.cs
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.CoreCompileInputs.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Shared.styles.css
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\projectbundle\OnlineTraining.Shared.bundle.scp.css
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\wycpxvp8wk-da95v2qkru.gz
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\nhd7anh13e-6gzpyzhau4.gz
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\pth2j47m99-8inm30yfxf.gz
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\tqf51oeigk-naga9ysrac.gz
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\8hvz0hotgt-naga9ysrac.gz
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.OnlineTraining.Shared.props
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.OnlineTraining.Shared.props
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.OnlineTraining.Shared.props
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\refint\OnlineTraining.Shared.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\ref\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.runtime.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.deps.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\bin\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.AssemblyReference.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfoInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.AssemblyInfo.cs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.csproj.CoreCompileInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Shared.styles.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\scopedcss\projectbundle\OnlineTraining.Shared.bundle.scp.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\wycpxvp8wk-da95v2qkru.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\nhd7anh13e-6gzpyzhau4.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\pth2j47m99-8inm30yfxf.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\tqf51oeigk-naga9ysrac.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\8hvz0hotgt-naga9ysrac.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.OnlineTraining.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.OnlineTraining.Shared.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.OnlineTraining.Shared.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.OnlineTraining.Shared.props
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\refint\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\OnlineTraining.Shared.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\ref\OnlineTraining.Shared.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\i8huheyffo-d6qwy2r56g.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\24s7lqsnfx-d6qwy2r56g.gz
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\obj\Debug\net9.0\compressed\s19a1z2cwf-odtvji1v2q.gz

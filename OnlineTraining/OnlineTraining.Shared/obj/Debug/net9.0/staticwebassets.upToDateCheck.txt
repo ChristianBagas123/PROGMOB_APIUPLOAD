@@ -1,0 +1,13 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\js\camera.js
+wwwroot\js\fileHelpers.js
+wwwroot\script.js
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\app.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\bootstrap\bootstrap.min.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\js\fileHelpers.js
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\script.js
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining\OnlineTraining.Shared\wwwroot\js\camera.js

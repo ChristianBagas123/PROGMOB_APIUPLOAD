@@ -1,0 +1,141 @@
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.AssemblyReference.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfoInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfo.cs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.CoreCompileInputs.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\appsettings.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.staticwebassets.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.exe
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.deps.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.runtimeconfig.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\System.Net.Http.Json.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Api.styles.css
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTr.62D8F1B4.Up2Date
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\refint\OnlineTraining.Api.dll
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.pdb
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.genruntimeconfig.cache
+D:\Project PROGMOB\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\ref\OnlineTraining.Api.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\appsettings.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.staticwebassets.endpoints.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.exe
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.deps.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.runtimeconfig.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.pdb
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\bin\Debug\net9.0\System.Net.Http.Json.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.AssemblyReference.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfoInputs.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfo.cs
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.CoreCompileInputs.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Api.styles.css
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTr.62D8F1B4.Up2Date
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\refint\OnlineTraining.Api.dll
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.pdb
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.genruntimeconfig.cache
+D:\TESTonlineCOURSE\OnlineTraining\OnlineTraining.Api\obj\Debug\net9.0\ref\OnlineTraining.Api.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\appsettings.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.staticwebassets.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.exe
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.deps.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.runtimeconfig.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\OnlineTraining.Api.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\bin\Debug\net9.0\System.Net.Http.Json.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.AssemblyReference.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfoInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.AssemblyInfo.cs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.csproj.CoreCompileInputs.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\scopedcss\bundle\OnlineTraining.Api.styles.css
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTr.62D8F1B4.Up2Date
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\refint\OnlineTraining.Api.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.pdb
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\OnlineTraining.Api.genruntimeconfig.cache
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\ref\OnlineTraining.Api.dll
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\OnlineTraining\PROGMOB_UPLOADIMG\OnlineTraining.Api\obj\Debug\net9.0\staticwebassets.build.json.cache

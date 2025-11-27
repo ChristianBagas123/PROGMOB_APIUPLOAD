@@ -1,0 +1,266 @@
+﻿@page "/courses/form"
+@page "/courses/form/{Id:int}"
+@inject HttpClient Http
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+
+@if (Id.HasValue)
+{
+    <PageTitle>Edit Kelas</PageTitle>
+    <h1>Edit Kelas</h1>
+}
+else
+{
+    <PageTitle>Tambah Kelas</PageTitle>
+    <h1>Tambah Kelas</h1>
+}
+
+@if (course == null || allTrainers == null)
+{
+    <p><em>Memuat formulir... (Pastikan API berjalan!)</em></p>
+}
+else
+{
+    <EditForm Model="course" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+
+        <div class="mb-3">
+            <label for="title" class="form-label">Judul Kelas</label>
+            <InputText id="title" class="form-control" @bind-Value="course.Title" />
+            <ValidationMessage For="@(() => course.Title)" />
+        </div>
+
+        <div class="mb-3">
+            <label for="trainer" class="form-label">Pengajar</label>
+            <InputSelect id="trainer" class="form-select" @bind-Value="course.TrainerId">
+                <option value="0">-- Pilih Pengajar --</option>
+                @foreach (var trainer in allTrainers)
+                {
+                    <option value="@trainer.Id">@trainer.Name (@trainer.Expertise)</option>
+                }
+            </InputSelect>
+            <ValidationMessage For="@(() => course.TrainerId)" />
+        </div>
+
+        <div class="mb-3">
+            <label for="category" class="form-label">Kategori</label>
+            <InputText id="category" class="form-control" @bind-Value="course.Category" />
+            <ValidationMessage For="@(() => course.Category)" />
+        </div>
+
+        <div class="mb-3">
+            <label for="description" class="form-label">Deskripsi</label>
+            <InputTextArea id="description" class="form-control" @bind-Value="course.Description" rows="5" />
+            <ValidationMessage For="@(() => course.Description)" />
+        </div>
+
+        <!-- ========================= -->
+        <!-- BAGIAN FOTO - SUDAH DIPERBAIKI -->
+        <!-- ========================= -->
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Foto Kursus</label>
+
+            <!-- Input kamera (disembunyikan) -->
+            <InputFile
+                   id="cameraInput"
+                   class="d-none"
+                   accept="image/*"
+                   capture="environment"
+                   OnChange="HandleFileSelected" />
+
+
+
+
+            <!-- Input galeri (disembunyikan) -->
+            <InputFile @ref="galleryInput"
+                       OnChange="HandleFileSelected"
+                       accept="image/*"
+                       class="d-none" />
+
+            <div class="d-flex gap-2">
+                <button type="button"
+                        class="btn btn-primary"
+                        @onclick="OpenCamera">
+                    📷 Ambil Foto
+                </button>
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        @onclick="OpenGallery">
+                    📁 Upload dari Galeri
+                </button>
+            </div>
+
+            @if (previewUrl != null)
+            {
+                <div class="mt-2">
+                    <img src="@previewUrl" alt="Preview" class="rounded shadow-sm" width="150" />
+                </div>
+            }
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(errorMessage))
+        {
+            <div class="alert alert-danger">@errorMessage</div>
+        }
+
+        <button type="submit" class="btn btn-success" disabled="@isSaving">
+            @if (isSaving)
+            {
+                <span class="spinner-border spinner-border-sm"></span>
+                <span>Menyimpan...</span>
+            }
+            else
+            {
+                <span class="oi oi-check"></span>
+                <span>Simpan</span>
+            }
+        </button>
+        <button type="button" class="btn btn-secondary" @onclick="GoBack">
+            <span class="oi oi-x"></span> Batal
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter]
+    public int? Id { get; set; }
+
+    private Course? course;
+    private List<Trainer>? allTrainers;
+    private string errorMessage = string.Empty;
+    private bool isSaving = false;
+    private IBrowserFile? selectedFile;
+    private string? previewUrl;
+
+    // REFERENCE untuk tombol kamera & galeri
+    private InputFile? cameraInput;
+    private InputFile? galleryInput;
+
+    private async Task HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+
+        using var stream = selectedFile.OpenReadStream(20 * 1024 * 1024);
+        using var ms = new MemoryStream();
+        await stream.CopyToAsync(ms);
+
+        string base64 = Convert.ToBase64String(ms.ToArray());
+        previewUrl = $"data:{selectedFile.ContentType};base64,{base64}";
+    }
+
+    // FUNGSI MEMBUKA KAMERA
+    private async Task OpenCamera()
+    {
+        await JS.InvokeVoidAsync("openNativeCamera", "cameraInput");
+    }
+
+
+    private async Task OpenGallery()
+    {
+        if (galleryInput != null)
+            await JS.InvokeVoidAsync("triggerFileInput", galleryInput.Element);
+    }
+
+
+
+
+    public class UploadResult
+    {
+        public string? Message { get; set; }
+        public string? FileName { get; set; }
+        public long Size { get; set; }
+        public string? Path { get; set; }
+    }
+
+    protected override async Task OnParametersSetAsync()
+    {
+        isSaving = false;
+        errorMessage = string.Empty;
+
+        try
+        {
+            allTrainers = await Http.GetFromJsonAsync<List<Trainer>>("api/trainers");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Gagal memuat trainer: {ex.Message}. Pastikan API berjalan.";
+        }
+
+        if (Id.HasValue)
+        {
+            course = await Http.GetFromJsonAsync<Course>($"api/courses/{Id.Value}");
+        }
+        else
+        {
+            course = new Course();
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        string? uploadedFileName = null;
+        isSaving = true;
+        errorMessage = string.Empty;
+
+        try
+        {
+            if (selectedFile != null)
+            {
+                using var originalStream = selectedFile.OpenReadStream(20 * 1024 * 1024);
+                var ms = new MemoryStream();
+                await originalStream.CopyToAsync(ms);
+                ms.Seek(0, SeekOrigin.Begin);
+
+                var content = new MultipartFormDataContent();
+                var fileContent = new StreamContent(ms);
+                fileContent.Headers.ContentType =
+                    new System.Net.Http.Headers.MediaTypeHeaderValue(selectedFile.ContentType);
+
+                content.Add(fileContent, "file", selectedFile.Name);
+
+                var uploadResponse = await Http.PostAsync("https://localhost:7176/api/upload/file", content);
+
+                if (uploadResponse.IsSuccessStatusCode)
+                {
+                    var result = await uploadResponse.Content.ReadFromJsonAsync<UploadResult>();
+                    uploadedFileName = result?.FileName;
+
+                    if (uploadedFileName != null)
+                        course.ImagePath = $"/uploads/{uploadedFileName}";
+                }
+                else
+                {
+                    errorMessage = "Gagal upload file: " + await uploadResponse.Content.ReadAsStringAsync();
+                    return;
+                }
+            }
+
+            HttpResponseMessage response;
+            if (Id.HasValue)
+                response = await Http.PutAsJsonAsync($"api/courses/{Id.Value}", course);
+            else
+                response = await Http.PostAsJsonAsync("api/courses", course);
+
+            if (response.IsSuccessStatusCode)
+                GoBack();
+            else
+                errorMessage = $"Gagal menyimpan: {await response.Content.ReadAsStringAsync()}";
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Exception: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    private void GoBack()
+    {
+        Nav.NavigateTo("/courses");
+    }
+}
